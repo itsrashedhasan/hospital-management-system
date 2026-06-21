@@ -1,0 +1,209 @@
+:root {
+    --primary-color: #5fc1df;  /* Sky Blue */
+    --secondary-color: #233329; /* Dark Greenish-Blue for accents */
+    --highlight-color: #ffffff; /* White for text and button hover */
+    --input-border-color: #5fc1df; /* Primary color for input borders */
+    --button-hover-bg: white; /* White background on button hover */
+    --font-family: 'Arial', cursive; /* Custom font */
+    --font-size: 16px; /* Standard font size for inputs */
+    --input-width: 100%; /* Standard input width */
+    --text-color: #333333; /* Dark Text */
+    --input-focus-color: #5fc1df; /* Highlight color for inputs */
+    --btn-hover-color: #5fc1df; /* Primary text on hover */
+    --background-color: #f7f9fc; /* Light Gray Background */
+
+    --input-padding: 8px 12px; /* Padding for inputs */
+    --input-border-radius: 4px; /* Subtle rounded corners */
+
+    --btn-radius: 8px; /* Button rounded corners */
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family), sans-serif;
+    color: var(--secondary-color);
+
+    font-size: var(--font-size);
+    line-height: 1.5; /* Ensures good readability */
+    background-color: var(--background-color);
+    color: var(--secondary-color);
+}
+
+.carousel-caption {
+    background-color: rgba(56, 56, 56, 0.5); /* Darker semi-transparent background */
+    color: var(--highlight-color); /* White text for contrast */
+    padding: 20px;
+    border-radius: 10px;
+    text-shadow: 2px 2px 4px rgba(48, 48, 48, 0.6); /* Adds a subtle text shadow for readability */
+}
+
+.carousel-item img {
+    opacity: 0.6; /* Adjust image opacity for subtle background effect */
+}
+
+.carousel-caption h5,
+.carousel-caption p {
+    color: var(--highlight-color); /* Ensures the text is white */
+    font-weight: normal; /* Adds emphasis to the header text */
+}
+
+
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.pricing .row {
+    padding-top: 0px;
+}
+
+.card {
+    margin-top: 57px;
+    border-radius: 8px 40px 40px 8px;
+    transition: all 0.5s ease-in-out;
+    box-shadow: 1px 0px 8px 2px var(--primary-color); /* Subtle shadow effect */
+}
+
+.bg-dark {
+    background-color: var(--primary-color); /* Sky blue background */
+}
+
+label {
+    color: var(--secondary-color);
+    font-family: var(--font-family);
+
+    font-size: var(--font-size);
+    margin-top: 10px;
+    display: block; /* Consistent spacing */
+}
+
+.jumbotron {
+    background-color: var(--primary-color); /* Sky blue background */
+
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for modern look */
+}
+
+#gender,
+#slot,
+#dept {
+    width: var(--input-width);
+}
+
+.form-group input {
+
+    border: none;
+    border-bottom: 2px solid var(--input-border-color); /* Border color with primary */
+    outline: none;
+    font-size: var(--font-size);
+    margin-bottom: 5px;
+    font-family: var(--font-family);
+
+    width: 100%;
+    padding: var(--input-padding);
+    border: 1px solid var(--input-border-color);
+    border-radius: var(--input-border-radius);
+    font-size: var(--font-size);
+    color: var(--secondary-color);
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+option {
+    width: 400px;
+    border: none;
+    border-bottom: 2px solid var(--input-border-color); /* Consistent dropdown border color */
+    outline: none;
+    font-size: var(--font-size);
+    margin-bottom: 5px;
+}
+
+.form-group input:hover {
+    background-color: ghostwhite; /* Hover effect for inputs */
+    border-color: var(--input-focus-color);
+    box-shadow: 0 0 4px rgba(79, 152, 202, 0.5); /* Light shadow on focus */
+}
+
+#btn {
+    background-color: var(--primary-color); /* Button background in primary color */
+    border-radius: 15px;
+    border: none;
+    position: relative;
+    width: var(--input-width);
+
+    padding: 10px;
+    font-size: var(--font-size);
+    color: var(--highlight-color);
+    background-color: var(--primary-color);
+
+    border-radius: var(--btn-radius);
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#btn:hover {
+    background-color: var(--button-hover-bg); /* Button hover effect */
+    color: var(--primary-color); /* Button text color on hover */
+    
+}
+
+/* Edit Button - Blue */
+.btn-edit {
+    background-color: blue;
+    color: var(--highlight-color);
+    border: none;
+    border-radius: var(--btn-radius);
+    transition: background-color 0.3s ease, color 0.3s ease;
+    padding: 10px;
+}
+
+.btn-edit:hover {
+    background-color: var(--button-hover-bg);
+    color: blue;
+    box-shadow: 0 0 4px rgba(0, 0, 255, 0.5); /* Blue hover shadow */
+}
+
+/* Delete Button - Red */
+.btn-delete {
+    background-color: red;
+    color: var(--highlight-color);
+    border: none;
+    border-radius: var(--btn-radius);
+    transition: background-color 0.3s ease, color 0.3s ease;
+    padding: 10px;
+}
+
+.btn-delete:hover {
+    background-color: var(--button-hover-bg);
+    color: red;
+    box-shadow: 0 0 4px rgba(255, 0, 0, 0.5); /* Red hover shadow */
+}
+
+
+/* Additional Styling for responsiveness */
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 1.5em;
+    }
+
+    #gender,
+    #slot,
+    #dept {
+        width: 100%;
+    }
+
+    .form-group input,
+    option,
+    #btn {
+        width: 100%;
+    }
+}
+
+
